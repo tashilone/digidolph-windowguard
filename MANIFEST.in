@@ -1,0 +1,1 @@
+include example.py bench.py test_windowguard.py CONTRIBUTING.md SECURITY.md

@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "digidolph-windowguard"
+version = "0.1.0rc1"
+description = "Thread-safe, process-local rolling quotas with provider cooldowns"
+requires-python = ">=3.11"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[tool.setuptools]
+py-modules = ["windowguard"]
